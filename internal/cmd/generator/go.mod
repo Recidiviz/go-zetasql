@@ -1,6 +1,8 @@
 module github.com/goccy/go-zetasql/internal/cmd/generator
 
-go 1.19
+go 1.21
+
+toolchain go1.26.11
 
 require (
 	github.com/bazelbuild/buildtools v0.0.0-20220211113555-f1ead6bc540d
